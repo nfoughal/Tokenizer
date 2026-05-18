@@ -2,27 +2,16 @@
 
 ## Overview
 
-The `nfoughal42` project is an ERC-20 token developed on the Ethereum blockchain using Solidity and OpenZeppelin libraries.
+`nfoughal42` is an ERC-20 token project developed on the Ethereum blockchain using Solidity and OpenZeppelin libraries.
 
-This project was created for educational purposes in order to understand how blockchain technology, smart contracts, and token standards work inside the Ethereum ecosystem.
-
-The token was deployed on the Ethereum Sepolia test network using Remix IDE and MetaMask.
-
----
-
-# Project Goals
-
-The main objective of this project is to learn and demonstrate:
-
-- blockchain fundamentals
-- smart contract development
+The project was created for educational and blockchain learning purposes to understand:
+- smart contracts
 - ERC-20 token standards
-- Ethereum deployment workflow
+- Ethereum deployment
 - MetaMask wallet integration
-- decentralized application concepts
-- token management mechanisms
+- Web3 development workflow
 
-This project also helps understand how cryptocurrencies and blockchain-based assets are created and managed.
+The token is deployed on the Ethereum Sepolia test network.
 
 ---
 
@@ -37,126 +26,16 @@ This project also helps understand how cryptocurrencies and blockchain-based ass
 | Standard | ERC-20 |
 | Decimals | 18 |
 | Initial Supply | 1,000,000 N42 |
+| Solidity Version | 0.8.20 |
+| Contract Address | `0x6900b7C89205aEAa3f9fA855D317AF67D9bD3FEB` |
 
 ---
 
-# Technologies Used
+# Contract Links
 
-## Ethereum
+## Sepolia Etherscan
 
-:contentReference[oaicite:0]{index=0} was selected because it is the most widely used blockchain for smart contracts and decentralized applications.
-
-Ethereum provides:
-- decentralized infrastructure
-- smart contract execution
-- token standards
-- large developer ecosystem
-- strong community support
-
----
-
-## Sepolia Testnet
-
-:contentReference[oaicite:1]{index=1} was used to safely test and deploy the smart contract without spending real ETH.
-
-Sepolia allows developers to:
-- test smart contracts
-- simulate real blockchain interactions
-- deploy contracts safely
-- learn blockchain development
-
----
-
-## Solidity
-
-:contentReference[oaicite:2]{index=2} is the programming language used to create Ethereum smart contracts.
-
-It allows developers to:
-- create tokens
-- define blockchain logic
-- manage digital assets
-- automate decentralized transactions
-
----
-
-## OpenZeppelin
-
-:contentReference[oaicite:3]{index=3} provides secure and audited smart contract libraries.
-
-Using OpenZeppelin helps:
-- reduce security risks
-- follow ERC-20 standards
-- simplify development
-- use professional blockchain practices
-
----
-
-## Remix IDE
-
-:contentReference[oaicite:4]{index=4} was used for:
-- writing Solidity code
-- compiling contracts
-- deploying contracts
-- interacting with smart contracts
-
-Remix is beginner-friendly and does not require installation.
-
----
-
-## MetaMask
-
-:contentReference[oaicite:5]{index=5} was used as the Ethereum wallet.
-
-MetaMask allows:
-- wallet management
-- Sepolia connection
-- transaction signing
-- smart contract deployment
-
----
-
-# Project Features
-
-The `nfoughal42` token includes several standard ERC-20 functionalities:
-
-- token transfers
-- balance checking
-- total supply tracking
-- token minting
-- token burning
-- ownership management
-
-The contract also uses owner permissions to secure administrative actions.
-
----
-
-# Security
-
-The project uses OpenZeppelin audited contracts to improve security and reliability.
-
-Security practices include:
-- owner-restricted functions
-- standard ERC-20 implementation
-- tested OpenZeppelin libraries
-- controlled token supply management
-
-Important:
-- private keys must remain secret
-- MetaMask recovery phrase must never be shared
-
----
-
-# Deployment Process
-
-The deployment workflow included:
-
-1. Creating a MetaMask wallet
-2. Connecting MetaMask to Sepolia
-3. Getting free SepoliaETH from faucets
-4. Writing the contract in Remix IDE
-5. Compiling the Solidity contract
-6. Deploying the contract through MetaMask
-7. Verifying deployment on Etherscan
+https://sepolia.etherscan.io/address/0x6900b7C89205aEAa3f9fA855D317AF67D9bD3FEB
 
 ---
 
@@ -174,34 +53,105 @@ tokenizer/
 │   └── deployment.md
 │
 └── documentation/
-    └── documentation.md
+    └── technical_documentation.md
 ```
 
 ---
 
-# Learning Outcomes
+# Technologies Used
 
-This project helped develop knowledge in:
+## Ethereum
 
-- blockchain architecture
-- Ethereum ecosystem
-- ERC-20 token standards
-- smart contract deployment
-- decentralized systems
-- wallet interaction
-- Web3 development basics
+[Ethereum Official Website](https://ethereum.org/)
+
+Ethereum is the blockchain platform used to deploy the smart contract and manage token transactions.
 
 ---
 
-# Future Improvements
+## Sepolia Testnet
 
-Possible future upgrades include:
-- staking systems
-- governance voting
-- frontend decentralized application
-- multisignature ownership
-- DAO integration
-- token vesting systems
+[Sepolia Testnet](https://sepolia.etherscan.io/)
+
+Sepolia is the Ethereum test network used for safe development and testing without using real ETH.
+
+---
+
+## Solidity
+
+[Solidity Programming Language](https://soliditylang.org/)
+
+Solidity is the programming language used to create Ethereum smart contracts.
+
+---
+
+## OpenZeppelin
+
+[OpenZeppelin Contracts](https://openzeppelin.com/contracts/)
+
+OpenZeppelin provides secure ERC-20 smart contract libraries and ownership management.
+
+---
+
+## Remix IDE
+
+[Remix IDE](https://remix.ethereum.org/)
+
+Remix IDE was used for:
+- writing smart contracts
+- compiling Solidity code
+- deploying contracts
+
+---
+
+## MetaMask
+
+[MetaMask](https://metamask.io/)
+
+MetaMask was used to:
+- connect to Ethereum Sepolia
+- sign transactions
+- deploy the contract
+- manage wallet accounts
+
+---
+
+# Project Features
+
+- ERC-20 compliant token
+- OpenZeppelin secure implementation
+- Owner-controlled minting
+- Owner-controlled burning
+- Token transfers
+- Total supply tracking
+- MetaMask compatibility
+- Sepolia testnet deployment
+
+---
+
+# Deployment Workflow
+
+The deployment process included:
+
+1. Creating a MetaMask wallet
+2. Connecting MetaMask to Sepolia
+3. Getting free SepoliaETH
+4. Writing the contract in Remix IDE
+5. Compiling the contract
+6. Deploying the smart contract
+7. Verifying transactions on Etherscan
+
+---
+
+# Learning Objectives
+
+This project helps understand:
+- blockchain architecture
+- Ethereum ecosystem
+- smart contract deployment
+- ERC-20 token standards
+- decentralized systems
+- wallet integration
+- Web3 fundamentals
 
 ---
 
@@ -209,43 +159,50 @@ Possible future upgrades include:
 
 ## Ethereum
 
-:contentReference[oaicite:6]{index=6}
+https://ethereum.org/
 
 ---
 
 ## MetaMask
 
-:contentReference[oaicite:7]{index=7}
+https://metamask.io/
 
 ---
 
 ## Remix IDE
 
-:contentReference[oaicite:8]{index=8}
+https://remix.ethereum.org/
 
 ---
 
 ## OpenZeppelin
 
-:contentReference[oaicite:9]{index=9}
+https://openzeppelin.com/contracts/
 
 ---
 
 ## Sepolia Etherscan
 
-:contentReference[oaicite:10]{index=10}
+https://sepolia.etherscan.io/
 
 ---
 
-# Conclusion
+# License
 
-The `nfoughal42` project demonstrates the complete lifecycle of creating and deploying an ERC-20 token on Ethereum.
+MIT License
 
-The project combines:
-- Solidity programming
-- blockchain interaction
-- wallet integration
-- smart contract deployment
-- Web3 development practices
+This project is open-source and intended for educational purposes.
 
-This token exists only on the Ethereum Sepolia test network for educational and learning purposes.
+---
+
+# Author
+
+nfoughal42 — Blockchain Learning Project
+
+---
+
+# Final Note
+
+The `nfoughal42` token project demonstrates the complete workflow of creating and deploying an ERC-20 token on Ethereum using modern Web3 development tools.
+
+The token exists only on the Ethereum Sepolia test network and has no real monetary value.
