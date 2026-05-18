@@ -442,43 +442,6 @@ burn(0xAddress, amount)
 
 ---
 
-# Developer Integration
-
-## Example Using ethers.js
-
-```javascript
-const contract = new ethers.Contract(
-    contractAddress,
-    abi,
-    signer
-);
-
-const balance = await contract.balanceOf(userAddress);
-
-const tx = await contract.transfer(
-    recipient,
-    amount
-);
-
-await tx.wait();
-```
-
----
-
-## Example Using web3.js
-
-```javascript
-const contract = new web3.eth.Contract(
-    abi,
-    contractAddress
-);
-
-const balance = await contract.methods
-    .balanceOf(userAddress)
-    .call();
-```
-
----
 
 # Token Units
 
@@ -493,11 +456,6 @@ Example:
 ```
 
 Helper examples:
-
-```javascript
-ethers.parseUnits("100", 18)
-ethers.formatUnits(value, 18)
-```
 
 ---
 
