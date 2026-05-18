@@ -35,7 +35,7 @@ The token is deployed on the Ethereum Sepolia test network.
 
 ## Sepolia Etherscan
 
-https://sepolia.etherscan.io/address/0x6900b7C89205aEAa3f9fA855D317AF67D9bD3FEB
+https://sepolia.etherscan.io/address/0x58a75623480b67a5409466892a9ee96fbcefcb6a
 
 ---
 
